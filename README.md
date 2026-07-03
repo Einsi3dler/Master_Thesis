@@ -1,17 +1,7 @@
-# eif5a
+# HYPUSINE X eif5a X GENOTYPE
 
 Run everything through `run.py`. List commands:
 
-```bash
-python run.py
-```
-
-## QR code (for a presentation)
-
-```bash
-python run.py qr "https://your-link-here" -o slides_qr.png
-python run.py qr "https://your-link-here" -o slides_qr.png --box 16 --ec H --svg
-```
 
 Or standalone: `python eif5a_qr.py "https://your-link-here" -o slides_qr.png`
 
